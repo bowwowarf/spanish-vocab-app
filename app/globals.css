@@ -1,6 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-incredibles-red: #E52421;
+  --color-incredibles-red-light: #FF3D3D;
+  --color-incredibles-orange: #F47920;
+  --color-incredibles-orange-light: #FF8C42;
+  --color-incredibles-black: #1A1A1A;
+  --color-incredibles-gold: #FFD700;
+}
+
 :root {
   --red: #E52421;
   --red-light: #FF3D3D;
